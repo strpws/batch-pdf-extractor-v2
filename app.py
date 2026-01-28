@@ -228,7 +228,7 @@ def call_openai_extract(client: OpenAI, model: str, pdf_text: str, pages_used: l
 # ----------------------------
 # Streamlit UI
 # ----------------------------
-st.set_page_config(page_title="Batch PDF Casualty Extractor", layout="wide")
+st.set_page_config(page_title="Batch PDF Casualty Extractor 2.0", layout="wide")
 st.title("Batch PDF Casualty Extractor (incident date + fatalities + injured)")
 
 st.caption(
